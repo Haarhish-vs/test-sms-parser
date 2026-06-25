@@ -1,25 +1,37 @@
 {
   "expo": {
-    "name": "test-sms",
-    "slug": "test-sms",
+    "name": "SpendSmart SMS Parser Test",
+    "slug": "spendsmart-sms-parser",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
+    "scheme": "spendsmart",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": false
     },
     "android": {
+      "package": "com.spendsmart.smsparser",
+      "permissions": [
+        "READ_SMS"
+      ],
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0A0E27",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
-      "predictiveBackGestureEnabled": false
+      }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "plugins": [
+      "expo-router",
+      "expo-status-bar"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "ac3d7732-45fe-4fef-8289-0b5f27ee4dd0"
+      }
+    },
+    "owner": "haarhish"
   }
 }
